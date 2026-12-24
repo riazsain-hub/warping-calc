@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Warping Calc</string>
+    <string name="title_activity_main">Warping Calc</string>
+    <string name="package_name">com.mill.warpingcalc</string>
+    <string name="custom_url_scheme">com.mill.warpingcalc</string>
+</resources>
